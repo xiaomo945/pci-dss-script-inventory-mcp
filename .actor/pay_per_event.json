@@ -1,0 +1,21 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "currency": "USD",
+  "events": {
+    "actor-start": {
+      "eventTitle": "Actor run or MCP session startup",
+      "eventDescription": "Charged once per Actor execution or MCP server initialization.",
+      "eventPriceUsd": 0.0005
+    },
+    "pci-script-csp-audit": {
+      "eventTitle": "PCI DSS Req 6.4.3 & 11.6.1 Script & CSP Audit",
+      "eventDescription": "Audits payment-page <script> inventory, SRI attributes, unauthorized third-party trackers, and Content-Security-Policy tampering directives.",
+      "eventPriceUsd": 0.005
+    },
+    "pci-eol-dependency-audit": {
+      "eventTitle": "PCI DSS Req 12.3.4 EOL & Unpinned Dependency Audit",
+      "eventDescription": "Scans package.json against unsupported EOL libraries and unpinned dependency specifiers.",
+      "eventPriceUsd": 0.003
+    }
+  }
+}

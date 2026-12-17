@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "PCI DSS v4.0.1 Script Inventory Audit Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "QSA Audit Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

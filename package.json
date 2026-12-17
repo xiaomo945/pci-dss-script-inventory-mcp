@@ -1,0 +1,31 @@
+{
+  "name": "pci-dss-script-inventory-mcp",
+  "version": "1.0.0",
+  "description": "Zero-Playwright Apify Pay-Per-Event & MCP Server auditing PCI DSS v4.0.1 Req 6.4.3 script inventory & SRI, Req 11.6.1 CSP headers, and Req 12.3.4 EOL package dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://tryouraitools.com/kit/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaomo945/pci-dss-script-inventory-mcp.git"
+  },
+  "scripts": {
+    "test": "node --test tests/test_actor.mjs",
+    "start": "node src/main.mjs",
+    "start:mcp-stdio": "node src/main.mjs --mcp-stdio"
+  },
+  "optionalDependencies": {
+    "apify": "^3.2.6"
+  },
+  "keywords": [
+    "pci dss 4.0.1",
+    "req 6.4.3",
+    "req 11.6.1",
+    "script inventory",
+    "content security policy",
+    "qsa audit mcp"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

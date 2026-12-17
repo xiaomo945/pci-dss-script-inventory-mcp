@@ -1,0 +1,51 @@
+{
+  "title": "PCI DSS v4.0.1 Script Inventory & EOL Audit Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Audit Mode",
+      "type": "string",
+      "editor": "select",
+      "description": "Run script/CSP checks (Req 6.4.3 & 11.6.1), EOL package check (Req 12.3.4), or batch_all.",
+      "enum": ["pci-script-csp-audit", "pci-eol-dependency-audit", "batch_all"],
+      "default": "batch_all"
+    },
+    "checkoutHtml": {
+      "title": "Payment / Checkout HTML Fragment",
+      "type": "string",
+      "editor": "textarea",
+      "description": "Sanitized HTML snippet from payment/checkout page containing <script> tags.",
+      "default": "<script src=\"https://js.stripe.com/v3/\" integrity=\"sha384-demo\" crossorigin=\"anonymous\"></script><script src=\"https://www.googletagmanager.com/gtm.js?id=GTM-DEMO\"></script>"
+    },
+    "cspHeader": {
+      "title": "Content-Security-Policy & HTTP Security Headers",
+      "type": "string",
+      "editor": "textarea",
+      "description": "Raw Content-Security-Policy (and optional Strict-Transport-Security / X-Content-Type-Options) header lines.",
+      "default": "Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://js.stripe.com"
+    },
+    "authorizedDomains": {
+      "title": "Pre-Authorized Payment Script Hostnames",
+      "type": "array",
+      "editor": "json",
+      "description": "Allowlist of approved third-party script hosts authorized under PCI DSS Req 6.4.3.",
+      "default": ["js.stripe.com", "checkout.creem.io"]
+    },
+    "packageJson": {
+      "title": "Frontend package.json Object (Optional)",
+      "type": "object",
+      "editor": "json",
+      "description": "Optional parsed package.json object to audit dependencies against PCI DSS Req 12.3.4 EOL software risks.",
+      "default": {
+        "name": "checkout-web",
+        "dependencies": {
+          "stripe": "^16.0.0",
+          "lodash": "4.17.19",
+          "moment": "^2.29.4"
+        }
+      }
+    }
+  },
+  "required": []
+}
