@@ -1,5 +1,9 @@
 # PCI DSS v4.0.1 Script Inventory & EOL Auditor (Pay-Per-Event + MCP Server)
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/xiaomo945/pci-dss-script-inventory-mcp/badges/score.svg)](https://glama.ai/mcp/servers/xiaomo945/pci-dss-script-inventory-mcp)
+
+> 🔍 **Glama MCP Listing & Inspector**: Browse tool schemas, inspect quality checks, or test live via [Glama MCP Inspector](https://glama.ai/mcp/inspector) on [https://glama.ai/mcp/servers/xiaomo945/pci-dss-script-inventory-mcp](https://glama.ai/mcp/servers/xiaomo945/pci-dss-script-inventory-mcp).
+
 Zero-Playwright deterministic Apify Actor & Model Context Protocol (MCP) server for **PCI DSS v4.0.1** compliance automation:
 
 - **Requirement 6.4.3**: Extracts all external `<script src="...">` and inline `<script>` elements from payment/checkout HTML, flags missing Subresource Integrity (`integrity="sha384-..."`), flags HTTP script loads, and flags unauthorized trackers (Google Tag Manager, Meta Pixel, Hotjar, Intercom) outside pre-approved payment hostnames.
