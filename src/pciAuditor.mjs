@@ -23,7 +23,7 @@ const KNOWN_TRACKER_HOSTS = new Set([
 
 const EOL_PACKAGE_RULES = [
   { name: 'moment', minMajor: null, maxMajorInclusive: 999, reason: 'Moment.js is in maintenance/legacy EOL mode; migrate to Temporal / Luxon / date-fns.' },
-  { name: 'request', minMajor: null, maxMajorInclusive: 999, reason: 'npm "request" is permanently deprecated and receives zero security patches.' },
+  { name: 'request', minMajor: null, maxMajorInclusive: 999, reason: 'npm "request" is officially deprecated and receives zero security patches.' },
   { name: 'jquery', minSafeSemver: '3.5.0', reason: 'jQuery < 3.5.0 has known DOM XSS CVEs unacceptable on cardholder/payment pages.' },
   { name: 'lodash', minSafeSemver: '4.17.21', reason: 'Lodash < 4.17.21 has prototype pollution & ReDoS CVEs.' },
   { name: 'handlebars', minSafeSemver: '4.7.7', reason: 'Handlebars < 4.7.7 is vulnerable to prototype pollution / RCE.' },
