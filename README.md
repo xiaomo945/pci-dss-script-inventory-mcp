@@ -11,7 +11,7 @@ Zero-Playwright deterministic Apify Actor & Model Context Protocol (MCP) server 
 - **Requirement 12.3.4**: Scans frontend `package.json` manifests for unpinned `*`/`latest` specifiers and legacy EOL payment-adjacent packages (`moment`, `request`, `jquery < 3.5.0`, `lodash < 4.17.21`, `crypto-js < 4.2.0`, `handlebars < 4.7.7`, `angular 1.x`).
 
 - ⚡ **Audit Payment Scripts & CSP in 60s (Free Zero-Upload Browser Sandbox)**: [PCI DSS v4.0.1 Script Auditor (`tryouraitools.com`)](https://tryouraitools.com/tools/pci-dss-script-auditor/) · [Compliance Hub (`/kit/`)](https://tryouraitools.com/kit/)
-- 🔑 **Offline QSA Evidence & Pro Suite (One-Time Commercial License)**: [**Buy `PC1` Pro (`$89` Creem)**](https://www.creem.io/product/prod_2Oaib9RkwYpwhOUO06TVJt) · [**Buy `BP1` All-Access Suite (`$149` Creem)**](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG) · [Enterprise Agentic Ops & MCP Security Kit (`$99` Gumroad)](https://9062378722276.gumroad.com/l/enterprise-agentic-ops-mcp-security-kit)
+- 🔑 **Offline QSA Evidence & Pro Suite (One-Time Commercial License)**: [**Buy `PC1` Pro (`$89` Creem)**](https://www.creem.io/product/prod_2Oaib9RkwYpwhOUO06TVJt) · [**PCI DSS QSA Script Inventory Kit (`$89` Gumroad)**](https://9062378722276.gumroad.com/l/2027-pci-dss-script-inventory-qsa-audit-kit) · [**Buy `BP1` All-Access Suite (`$149` Creem)**](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG) · [Enterprise Agentic Ops & MCP Security Kit (`$99` Gumroad)](https://9062378722276.gumroad.com/l/enterprise-agentic-ops-mcp-security-kit)
 
 ## Pay-Per-Event Pricing
 
